@@ -25,7 +25,7 @@ ActiveRecord::Schema.define(version: 20160908144346) do
     t.string   "ticket_id"
     t.string   "film_id"
     t.string   "user_id"
-    t.string   "sesion_id"
+    t.string   "session_id"
     t.datetime "date"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
